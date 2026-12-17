@@ -82,6 +82,7 @@
     .ok i{background:#5fd3a3}
   }
 
+  [hidden]{display:none !important}
   .lock{min-height:78vh;display:flex;align-items:center;justify-content:center;padding:20px 0}
   .lockbox{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 22px;max-width:400px;width:100%;text-align:center}
   .lockico{font-size:34px;line-height:1}
@@ -117,7 +118,7 @@
   </div>
 </div>
 <script>
-const P={s:"NUDTzCPgl25O3n00WFGfZg==",i:"mWXvmeAtG2eP3slw",c:"ay9SYpcXWffKi/tNkSZdxW5AvmURdvoNUcpQco50boOVCIegDJoi8SXUqUEevJHgGEFRTRth1AjyaZWO+rMYzUdEpRK/7F1FVsCDU+mcTU9gtSDQBtlVb7cznTMIIikMtoaxihRG39lhzrtWXDxr5HKCqzhX6vSUhoPS5bCQ+v1q8l/CahTJZBMKg0Hg6J719LopQDkTWjCJ0DMpBIL66u+vkUpUU8hwu2V1OLpnWKjNLVDuzQj2FYz+XNZ9amJUrQJEid7P2xAQ31koQEbzkZHn68UyFrSs0BmxYtKGZQlrZ1uIT6zIramL4doseRvTPQ6osw9pcdvhNZvOu3FpMtCd2mQ4Qqg10Tb9mt8yNZgiEmCJ8rswnX+w3ZkZtgzsP0x6DILSVo/I4wBMeQQ9g1Ehluhiq+LkENcxcnnskrxUan3HkdJFPTKmmBlsEDKNXG9crbPBjsxjAWf0CzQCzKfEhI1BzekBiVRIE3yLU2QROQHx3EeLplhg6rqFJxaiQy59Lwj9y+F0akMZywbI4YPdSn7aMCcl19vhOf0pY732ATUz+XBxLVWmzz8HyAI5IqvUdDOv/L7TXUHLY4vRryh/yXYyqLJvjOarmUr0cUzMsre0kXxzOLH8NsgI98rxc1CwBaucFh+X9uluXLIFoehAETKJoIAbEgBjLWnDnW9HDw==",n:150000};
+const P={s:"koiKLIi3OElhW7z2L8ufoQ==",i:"ipV6SFP2awxdLuW5",c:"cNvw27S1CjHgFlpFSEYHbam9OBfHKToxvQJXQOESuCXKM6d8Mf6QhXqgBuQYNwqJlJCztKDDs8BUuTb9QveCAtcjWjyEz3dCfrwFKkSdVjp7fVk2fpjYWdEjvZ4nsRnLgMKMNo0mtx4nufpUgGfbCb4MyRvE4vlg4n6eL2gvqfJDYl15hDCzeGeUzoIWLdjXgClmSeh9HdblrHSQ4jvrJybcVVBrTERSIXS/eBDSCITZXzCYL0zSfK0vqNS2iwpMkDRrU39Rz3YRwe/oq6wkqhU+iuRTJuwmeN0FhvG5saoa4TcABO0gonB1ZqLxOKLfwg3FZbgQujIJ0E/pSX5W9sa9p+wmfHzu/Mr5a2FImrLv52QK3cWvXtQa4FsUemIXltYFMYddFzy23Y0p59w1UiY3UrudduaSfDUauuXa7d1AYIVVT6qDD0YcKNQJAUYW2/v4but1/hFdXgBUGK5bqBti+M42Tz3miRxCwCQ0s5743iivin0jvJvzGI2ARatvH+xSlInsWU8sEC8qIM4tiYlJIf9c2kA5136mN8g6gdigjEGck1QJvtLUksZbdcNj+I4G6IRmdSWiGQ1W+dZAERF2w9EI6Qy8JfaYHLbQW4NY728oAs5BpPAUWT1eyZiMbts76RlJ0bYXfrfYGfmKIgCMp7Qlawhzuk5plNX4Ml9xIA==",n:150000};
 const b64=u=>{const s=atob(u),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a};
 const enc=new TextEncoder(),dec=new TextDecoder();
 function norm(s){return (s||"").toString().toLowerCase().replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[\u064B-\u0652]/g,"").trim();}
