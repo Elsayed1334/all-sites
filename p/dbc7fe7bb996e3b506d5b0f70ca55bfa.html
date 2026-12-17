@@ -117,7 +117,7 @@
   </div>
 </div>
 <script>
-const P={s:"siNI7UOdWkvvLakAjJrG3A==",i:"nUq/8XqtVAN9ti3Q",c:"Th8UVpuP+rLjr3K4DIHtaK5dSTwfgDF78HQVtOd/O8/OfLlTyqTx3pBR9JjvHVPscqJy/fTnHpOHouR7T038/SY40xFowoLENvVpf1uh8MxL0eZt8ntBkeD2WDClbOBOYOrrC7xsPO9L0p/IEkycYcz6edCGZNIojOLKpDARd5x6PM4343qZd09YccOeslRNLFNybfvGlu93bmGSSWsmZlKK6fGzAHVMIIoWXXJ60CT0gbrQBfnAbK0XDYTvm9B4Uw1LH1iooSC44zOg7ezncbo5t73vljnHqim0WqJQiZWSNYHWKAx+lpO+UHI96Oz+jxDSfSWq9sZizDSew2B6RAjBx2UDbfLRfWavnaoCjqQR8gm5ee8z28pCs3XlOdKCcTyMRe550b2yraf++rmFGyysPaG2NUaDkmJITN7yd8hUn4T6YeseixryBkVqQ+ETsKX72PYxw0ElT2XjT4Y+5B2rMpDs1AU96PEwH2AN7N8LJuTRuolKRyLZQgyl7CNRJDRyN6vFAzGavBHiC10HzKg9xRgzby2TBszr0hGfn8TRFy5jKr+PpqosTpZz2oHmmXFXwvoSgsl8EUQyUaaO7pVzbZR4n1q8DKZo4trtJK0vP1Fiy0LG1T00nr9rhygKuX41XbXS0KhMyLKd/M+CarPf0mGfiny3WVb5/HdNJDmQiQ==",n:150000};
+const P={s:"68mMALQNGslwZFr6jdiL5g==",i:"CratNRGUVTvpbUXG",c:"g6IckOA/EapDJCjFb5PjDjz6+dKbkkV3Mj0TFLIU7IXo43HYOP5SNmLAmR5tRKS390j26Oby1yg6PSFgp6f52xnnlwXug5WCX2FD9SH2O7mYei4ydS29rLR6kB1/RWgAN6YwR/pqlCnZ80e2lfCkatBGuXZrPsNHSmIemNTg3ay76CFuEBOTR9rJV9hHBV+FU80xXpaYLys6ksLHAzoYIJx83qWxE+seXj+9F2StQgzReDKgtq2Z121vox8G1ZiT36glww8u2JC5OQck9UEr8kfQgjX5Dtc4dv+FzGUQoooDeSe9/c5qz6eNah/V28DMl95cIVzfEvS7cNPNyYgpVw1WDL6PKDUoU4AVTV2iI8q0MfHjA+wkjFhSZxCTa6cgp8WKprhPP5LeDHUhrEEnaf+C3iFN3iqD6oYCq3hXHeQrvPOWDjoyW1d4+5xKllWiVqaH29YMTaKGX52pcXZdADDeYkplBCWWBY0cMnTySKRpUL1OzlOjhTfOShgpqsy+wjEBw2Dm+nM1ovvvLSctx3/0M9ct3n1dxLeboCXpE6s2Jf84/FkFQlZP4AOYYsgRIFMzConyyG/N5aWVhFWnh6FYr71r4M9S+UlhCMy/AA5Pw0Ug6mS192HZqxcPcKtVv0kcQMw+ceMcpVOifGeEbcRaFFHLbVfnyKnDriR8NqsB/Q==",n:150000};
 const b64=u=>{const s=atob(u),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a};
 const enc=new TextEncoder(),dec=new TextDecoder();
 function norm(s){return (s||"").toString().toLowerCase().replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[\u064B-\u0652]/g,"").trim();}
@@ -128,7 +128,7 @@ function cardHTML(s){return `<a class="card" href="${s.u}" target="_blank" rel="
   </a>`;}
 async function unlock(pw){
   const km=await crypto.subtle.importKey('raw',enc.encode(pw.normalize('NFKC')),{name:'PBKDF2'},false,['deriveKey']);
-  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(P.s),iterations:P.n,name:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(P.s),iterations:P.n,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
   const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(P.i)},key,b64(P.c));
   return JSON.parse(dec.decode(pt)).t;
 }
