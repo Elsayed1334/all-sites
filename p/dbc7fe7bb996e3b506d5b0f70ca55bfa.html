@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>أدواتي</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#12232e; --muted:#5c6b76;
+    --line:#e4e8ee; --brand:#0b3b5b; --brand-2:#136f8a;
+    --radius:16px; --shadow:0 1px 2px rgba(16,32,44,.06),0 6px 18px rgba(16,32,44,.06);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Kufi Arabic","Noto Naskh Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+    line-height:1.6; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:24px 18px 56px}
+  header.top{text-align:center;padding:18px 0 6px}
+  header.top .logo{
+    display:inline-flex;align-items:center;gap:10px;justify-content:center;
+    font-weight:800;font-size:15px;color:var(--brand);
+  }
+  header.top .logo span.dot{width:9px;height:9px;border-radius:50%;background:var(--brand-2);display:inline-block}
+  h1{font-size:clamp(24px,5vw,34px);margin:10px 0 6px;letter-spacing:-.2px}
+  .sub{color:var(--muted);font-size:15px;margin:0 auto 18px;max-width:620px}
+  .searchbar{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg),var(--bg) 70%,rgba(246,247,249,.86));padding:10px 0 14px}
+  .search{position:relative;max-width:560px;margin:0 auto}
+  .search input{
+    width:100%;padding:14px 46px 14px 16px;border:1px solid var(--line);border-radius:14px;
+    font-size:16px;background:#fff;color:var(--ink);box-shadow:var(--shadow);outline:none;
+  }
+  .search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(19,111,138,.12)}
+  .search .ico{position:absolute;inset-inline-end:14px;top:50%;transform:translateY(-50%);color:var(--muted);width:18px;height:18px;display:block}
+  .count-line{text-align:center;color:var(--muted);font-size:13px;margin-top:10px}
+  section.cat{margin-top:30px}
+  section.cat h2{
+    display:flex;align-items:center;gap:10px;font-size:17px;margin:0 0 12px;
+    color:var(--brand);border-inline-start:4px solid var(--brand-2);padding-inline-start:10px;
+  }
+  section.cat h2 .n{
+    font-size:12px;font-weight:700;color:var(--brand-2);background:rgba(19,111,138,.1);
+    border-radius:999px;padding:1px 9px;
+  }
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+  a.card{
+    display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px;box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+    min-width:0;
+  }
+  a.card:hover{transform:translateY(-2px);border-color:#c9d6e2}
+  .ic{
+    flex:0 0 auto;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    font-size:20px;font-weight:800;color:#fff;background:var(--brand);line-height:1
+  }
+  .txt{min-width:0}
+  .txt b{display:block;font-size:15.5px;font-weight:700;margin-bottom:2px}
+  .txt small{display:block;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+  .ok{
+    display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:11.5px;color:#0d7a4f;
+    background:rgba(13,122,79,.09);border-radius:999px;padding:1px 8px;font-weight:600
+  }
+  .ok i{width:6px;height:6px;border-radius:50%;background:#0d7a4f;display:inline-block}
+  .empty{display:none;text-align:center;color:var(--muted);padding:40px 10px}
+  footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
+  @media (max-width:560px){
+    .wrap{padding:16px 12px 40px}
+    .grid{grid-template-columns:1fr}
+    a.card{padding:12px}
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0e1418;--card:#151d23;--ink:#e8eef2;--muted:#9fb0bb;--line:#233039}
+    .search input{background:#151d23}
+    .searchbar{background:linear-gradient(#0e1418,#0e1418 70%,rgba(14,20,24,.86))}
+    .ok{color:#5fd3a3;background:rgba(95,211,163,.12)}
+    .ok i{background:#5fd3a3}
+  }
+</style>
+  .lock{min-height:78vh;display:flex;align-items:center;justify-content:center;padding:20px 0}
+  .lockbox{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 22px;max-width:400px;width:100%;text-align:center}
+  .lockico{font-size:34px;line-height:1}
+  .lockbox h1{font-size:22px;margin:10px 0 4px}
+  .lockbox .sub{margin:0 0 18px;font-size:14px}
+  #f{display:flex;flex-direction:column;gap:10px}
+  #pw{padding:13px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;text-align:center;outline:none;background:#fff;color:var(--ink)}
+  #pw:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(19,111,138,.12)}
+  #f button{padding:13px;border:0;border-radius:12px;background:var(--brand);color:#fff;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer}
+  .err{color:#a12b2b;font-size:14px;margin:12px 0 0}
+  .hint{color:var(--muted);font-size:12px;margin-top:14px}
+</head>
+<body>
+<div class="wrap">
+  <div id="lock" class="lock">
+    <div class="lockbox">
+      <div class="lockico">🔒</div>
+      <h1>صفحة خاصة</h1>
+      <p class="sub">اكتب كلمة المرور للدخول.</p>
+      <form id="f" autocomplete="off">
+        <input id="pw" type="password" autocomplete="current-password" placeholder="كلمة المرور" required>
+        <button type="submit">دخول</button>
+      </form>
+      <p id="err" class="err" hidden></p>
+      <p class="hint">المحتوى مشفّر — من غير كلمة المرور مفيش حاجة بتظهر.</p>
+    </div>
+  </div>
+  <div id="app" hidden>
+    <header class="top"><div class="logo"><span class="dot"></span> شبكة إتقان</div></header>
+    <h1>أدواتي</h1>
+    <p class="sub">صفحة خاصة — مش جزء من الفهرس العام.</p>
+    <div id="sections"></div>
+  </div>
+</div>
+<script>
+const P={s:"siNI7UOdWkvvLakAjJrG3A==",i:"nUq/8XqtVAN9ti3Q",c:"Th8UVpuP+rLjr3K4DIHtaK5dSTwfgDF78HQVtOd/O8/OfLlTyqTx3pBR9JjvHVPscqJy/fTnHpOHouR7T038/SY40xFowoLENvVpf1uh8MxL0eZt8ntBkeD2WDClbOBOYOrrC7xsPO9L0p/IEkycYcz6edCGZNIojOLKpDARd5x6PM4343qZd09YccOeslRNLFNybfvGlu93bmGSSWsmZlKK6fGzAHVMIIoWXXJ60CT0gbrQBfnAbK0XDYTvm9B4Uw1LH1iooSC44zOg7ezncbo5t73vljnHqim0WqJQiZWSNYHWKAx+lpO+UHI96Oz+jxDSfSWq9sZizDSew2B6RAjBx2UDbfLRfWavnaoCjqQR8gm5ee8z28pCs3XlOdKCcTyMRe550b2yraf++rmFGyysPaG2NUaDkmJITN7yd8hUn4T6YeseixryBkVqQ+ETsKX72PYxw0ElT2XjT4Y+5B2rMpDs1AU96PEwH2AN7N8LJuTRuolKRyLZQgyl7CNRJDRyN6vFAzGavBHiC10HzKg9xRgzby2TBszr0hGfn8TRFy5jKr+PpqosTpZz2oHmmXFXwvoSgsl8EUQyUaaO7pVzbZR4n1q8DKZo4trtJK0vP1Fiy0LG1T00nr9rhygKuX41XbXS0KhMyLKd/M+CarPf0mGfiny3WVb5/HdNJDmQiQ==",n:150000};
+const b64=u=>{const s=atob(u),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a};
+const enc=new TextEncoder(),dec=new TextDecoder();
+function norm(s){return (s||"").toString().toLowerCase().replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[\u064B-\u0652]/g,"").trim();}
+function mono(s){const t=(s||"").replace(/^ال/,"").trim();return t.charAt(0)||"•";}
+function cardHTML(s){return `<a class="card" href="${s.u}" target="_blank" rel="noopener">
+    <span class="ic" style="background:${s.col}">${mono(s.n)}</span>
+    <span class="txt"><b>${s.n}</b><small>${s.d}</small><span class="ok"><i></i>شغال</span></span>
+  </a>`;}
+async function unlock(pw){
+  const km=await crypto.subtle.importKey('raw',enc.encode(pw.normalize('NFKC')),{name:'PBKDF2'},false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(P.s),iterations:P.n,name:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(P.i)},key,b64(P.c));
+  return JSON.parse(dec.decode(pt)).t;
+}
+function show(list){
+  document.getElementById('sections').innerHTML='<section class="cat"><h2>الأدوات <span class="n">'+list.length+'</span></h2><div class="grid">'+list.map(cardHTML).join('')+'</div></section>';
+  document.getElementById('lock').hidden=true;
+  document.getElementById('app').hidden=false;
+}
+const errEl=document.getElementById('err');
+document.getElementById('f').addEventListener('submit',async e=>{
+  e.preventDefault();
+  errEl.hidden=true;
+  const pw=document.getElementById('pw').value;
+  if(!(window.crypto&&crypto.subtle)){errEl.textContent='المتصفح مش بيدعم فك التشفير. جرّب متصفح تاني.';errEl.hidden=false;return;}
+  try{
+    const list=await unlock(pw);
+    try{sessionStorage.setItem('pk',pw)}catch(_){}
+    show(list);
+  }catch(_){
+    errEl.textContent='كلمة المرور غير صحيحة.';
+    errEl.hidden=false;
+  }
+});
+(function(){
+  let pw=null; try{pw=sessionStorage.getItem('pk')}catch(_){}
+  if(pw) unlock(pw).then(show).catch(()=>{try{sessionStorage.removeItem('pk')}catch(_){}});
+})();
+</script>
+</body>
+</html>
