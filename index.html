@@ -144,6 +144,15 @@ const SITES = [
   {n:"تاج الأناقة", e:"Taj", u:"https://taj.itqan-ifrs.com/", d:"إدارة مشغل خياطة: طلبات ومقاسات وزبائن.", c:"serv", ic:"👗", col:"#8a2f5a"},
   {n:"بيوتي سنتر", e:"Beauty", u:"https://beauty.itqan-ifrs.com/", d:"حجز مواعيد صالون التجميل.", c:"serv", ic:"💅", col:"#a2506b"},
   {n:"المشعان للأقمشة", e:"Almashaan", u:"https://almashaan.itqan-ifrs.com/", d:"كتالوج أقمشة وطلبات.", c:"serv", ic:"🧵", col:"#5a5a2a"},
+  {n:"مكتب ٣D", e:"Office3D", u:"https://office3d.itqan-ifrs.com/", d:"اعرض مكتبك للعميل بشكل ثلاثي الأبعاد.", c:"pers", ic:"🪑", col:"#4a5f8a"},
+  {n:"روج", e:"Rwj", u:"https://rwj.itqan-ifrs.com/", d:"بوست واحد لكل جروباتك وصفحاتك.", c:"pers", ic:"📣", col:"#7a3f6b"},
+  {n:"مركز النشر", e:"Nashr", u:"https://nashr.itqan-ifrs.com/", d:"نشر المحتوى على منصات الشبكة.", c:"pers", ic:"📤", col:"#4a4a7a"},
+  {n:"تطريز", e:"Tatreez", u:"https://tatreez.itqan-ifrs.com/", d:"أدوات التطريز والتصاميم.", c:"pers", ic:"🪡", col:"#7a4a6b"},
+  {n:"أدواتي", e:"Adawat", u:"https://adawat.itqan-ifrs.com/", d:"كل أدوات المحاسب في مكان واحد.", c:"pers", ic:"🧰", col:"#2c6b7a"},
+  {n:"حسبة", e:"Hesba", u:"https://hesba.itqan-ifrs.com/", d:"حاسبة نهاية الخدمة والراتب والتأمينات.", c:"pers", ic:"🧮", col:"#0f6b7a"},
+  {n:"جيبي", e:"Jibi", u:"https://jibi.itqan-ifrs.com/", d:"متتبع المصروف اليومي.", c:"pers", ic:"💳", col:"#3f6b4f"},
+  {n:"منبه دواء", e:"Dawa", u:"https://dawa.itqan-ifrs.com/", d:"تذكير بمواعيد الدواء.", c:"pers", ic:"💊", col:"#8a4a4a"},
+  {n:"جرد", e:"Jard", u:"https://jard.itqan-ifrs.com/", d:"جرد المخزون والبضائع.", c:"pers", ic:"📦", col:"#6b5a2a"},
 ];
 
 const CATS = {
@@ -153,7 +162,8 @@ const CATS = {
   books: {t:"كتب وأدب", ic:"📚"},
   tools: {t:"أدوات وحاسبات", ic:"🧰"},
   media: {t:"ترفيه وصوتيات", ic:"🎧"},
-  serv:  {t:"خدمات", ic:"🛠️"}
+  serv:  {t:"خدمات", ic:"🛠️"},
+  pers:  {t:"الأدوات الشخصية", ic:"🧰"}
 };
 
 const sectionsEl = document.getElementById("sections");
@@ -190,8 +200,13 @@ function render(filter){
     sectionsEl.appendChild(sec);
   }
   emptyEl.style.display = shown ? "none" : "block";
-  const activeCats = Object.keys(CATS).filter(k => SITES.some(s => s.c === k)).length;
-  countLine.textContent = q ? `${shown} نتيجة من ${SITES.length} موقع` : `${SITES.length} موقع في ${activeCats} أقسام`;
+  const persCount = SITES.filter(s => s.c === 'pers').length;
+  const visitorCount = SITES.length - persCount;
+  const activeCats = Object.keys(CATS).filter(k => k !== 'pers' && SITES.some(s => s.c === k)).length;
+  countLine.textContent = q
+    ? `${shown} نتيجة من ${SITES.length} عنصر`
+    : (persCount ? `${visitorCount} موقع في ${activeCats} أقسام · ${persCount} أدوات شخصية`
+                  : `${SITES.length} موقع في ${activeCats} أقسام`);
 }
 
 qEl.addEventListener("input", e => render(e.target.value));
