@@ -188,7 +188,8 @@ function render(filter){
     sectionsEl.appendChild(sec);
   }
   emptyEl.style.display = shown ? "none" : "block";
-  countLine.textContent = q ? `${shown} نتيجة من ${SITES.length} موقع` : `${SITES.length} موقع في ${Object.keys(CATS).length} أقسام`;
+  const activeCats = Object.keys(CATS).filter(k => SITES.some(s => s.c === k)).length;
+  countLine.textContent = q ? `${shown} نتيجة من ${SITES.length} موقع` : `${SITES.length} موقع في ${activeCats} أقسام`;
 }
 
 qEl.addEventListener("input", e => render(e.target.value));
