@@ -156,13 +156,16 @@ const SITES = [
 const CATS = {
   acc:   {t:"محاسبة ومعايير", ic:"📊"},
   islam: {t:"إسلامي", ic:"🕌"},
-  kids:  {t:"حواديت وأطفال", ic:"🧸"},
-  books: {t:"كتب وأدب", ic:"📚"},
-  tools: {t:"أدوات وحاسبات", ic:"🧰"},
+  books: {t:"كتب وأدب وتاريخ", ic:"📚"},
   media: {t:"ترفيه وصوتيات", ic:"🎧"},
+  kids:  {t:"حواديت وأطفال", ic:"🧸"},
+  tools: {t:"أدوات وحاسبات", ic:"🧰"},
   serv:  {t:"خدمات", ic:"🛠️"},
   pers:  {t:"الأدوات الشخصية", ic:"🧰"}
 };
+
+/* ترتيب الأقسام الثابت — مش بيتغير مع كل تحميل */
+const CAT_ORDER = ["acc","islam","books","media","kids","tools","serv","pers"];
 
 const sectionsEl = document.getElementById("sections");
 const qEl = document.getElementById("q");
@@ -187,8 +190,9 @@ function render(filter){
   const q = norm(filter);
   sectionsEl.innerHTML = "";
   let shown = 0;
-  for (const key of Object.keys(CATS)){
-    const list = SITES.filter(s => s.c === key && (!q || norm(s.n+" "+s.e+" "+s.d).includes(q)));
+  for (const key of CAT_ORDER){
+    const list = SITES.filter(s => s.c === key && (!q || norm(s.n+" "+s.e+" "+s.d).includes(q)))
+      .slice().sort((a,b) => norm(a.n).localeCompare(norm(b.n), "ar"));
     if (!list.length) continue;
     shown += list.length;
     const sec = document.createElement("section");
@@ -200,7 +204,7 @@ function render(filter){
   emptyEl.style.display = shown ? "none" : "block";
   const persCount = SITES.filter(s => s.c === 'pers').length;
   const visitorCount = SITES.length - persCount;
-  const activeCats = Object.keys(CATS).filter(k => k !== 'pers' && SITES.some(s => s.c === k)).length;
+  const activeCats = CAT_ORDER.filter(k => k !== 'pers' && SITES.some(s => s.c === k)).length;
   countLine.textContent = q
     ? `${shown} نتيجة من ${SITES.length} عنصر`
     : (persCount ? `${visitorCount} موقع في ${activeCats} أقسام · ${persCount} أدوات شخصية`
