@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="stylesheet" href="https://elsayed1334.github.io/base.css?v=6">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كل المواقع — شبكة إتقان</title>
+<meta name="description" content="فهرس مواقع شبكة إتقان: محاسبة ومعايير، إسلامي، حواديت وأطفال، كتب وأدب، أدوات وحاسبات، ترفيه وصوتيات، خدمات.">
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#12232e; --muted:#5c6b76;
+    --line:#e4e8ee; --brand:#0b3b5b; --brand-2:#136f8a;
+    --radius:16px; --shadow:0 1px 2px rgba(16,32,44,.06),0 6px 18px rgba(16,32,44,.06);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Kufi Arabic","Noto Naskh Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+    line-height:1.6; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:24px 18px 56px}
+  header.top{text-align:center;padding:18px 0 6px}
+  header.top .logo{
+    display:inline-flex;align-items:center;gap:10px;justify-content:center;
+    font-weight:800;font-size:15px;color:var(--brand);
+  }
+  header.top .logo span.dot{width:9px;height:9px;border-radius:50%;background:var(--brand-2);display:inline-block}
+  h1{font-size:clamp(24px,5vw,34px);margin:10px 0 6px;letter-spacing:-.2px}
+  .sub{color:var(--muted);font-size:15px;margin:0 auto 18px;max-width:620px}
+  .searchbar{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg),var(--bg) 70%,rgba(246,247,249,.86));padding:10px 0 14px}
+  .search{position:relative;max-width:560px;margin:0 auto}
+  .search input{
+    width:100%;padding:14px 46px 14px 16px;border:1px solid var(--line);border-radius:14px;
+    font-size:16px;background:#fff;color:var(--ink);box-shadow:var(--shadow);outline:none;
+  }
+  .search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(19,111,138,.12)}
+  .search .ico{position:absolute;inset-inline-end:14px;top:50%;transform:translateY(-50%);color:var(--muted);width:18px;height:18px;display:block}
+  .count-line{text-align:center;color:var(--muted);font-size:13px;margin-top:10px}
+  section.cat{margin-top:30px}
+  section.cat h2{
+    display:flex;align-items:center;gap:10px;font-size:17px;margin:0 0 12px;
+    color:var(--brand);border-inline-start:4px solid var(--brand-2);padding-inline-start:10px;
+  }
+  section.cat h2 .n{
+    font-size:12px;font-weight:700;color:var(--brand-2);background:rgba(19,111,138,.1);
+    border-radius:999px;padding:1px 9px;
+  }
+  .grid{display:grid;gap:10px;grid-template-columns:1fr}
+  a.card{
+    display:flex;flex-direction:row;gap:12px;align-items:flex-start;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:12px 14px;box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+    min-width:0;min-height:96px;
+  }
+  a.card:hover{transform:translateY(-2px);border-color:#c9d6e2}
+  .ic{
+    flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    font-size:18px;font-weight:800;color:#fff;background:var(--brand);line-height:1
+  }
+  .txt{min-width:0;flex:1 1 auto;text-align:start}
+  .txt b{display:block;font-size:15.5px;font-weight:700;margin:0 0 2px;line-height:1.4}
+  .txt small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--muted);font-size:13px;line-height:1.55}
+  .ok{
+    display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:11.5px;color:#0d7a4f;
+    background:rgba(13,122,79,.09);border-radius:999px;padding:1px 8px;font-weight:600
+  }
+  .ok i{width:6px;height:6px;border-radius:50%;background:#0d7a4f;display:inline-block}
+  .empty{display:none;text-align:center;color:var(--muted);padding:40px 10px}
+  footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
+  @media (max-width:560px){
+    .wrap{padding:16px 12px 40px}
+    a.card{padding:11px 12px;gap:10px;min-height:88px}
+    .ic{width:36px;height:36px;font-size:17px;border-radius:10px}
+    .txt b{font-size:14.5px}
+    .txt small{font-size:12.5px}
+    section.cat h2{font-size:16px}
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0e1418;--card:#151d23;--ink:#e8eef2;--muted:#9fb0bb;--line:#233039}
+    .search input{background:#151d23}
+    .searchbar{background:linear-gradient(#0e1418,#0e1418 70%,rgba(14,20,24,.86))}
+    .ok{color:#5fd3a3;background:rgba(95,211,163,.12)}
+    .ok i{background:#5fd3a3}
+  }
+</style>
+<style>
+/* ================= THEME v2 — سلامة العرض واللمس (طبقة آمنة) ================= */
+html{overflow-x:clip}
+body{overflow-x:clip;max-width:100%}
+img,video,iframe{max-width:100%}
+:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media (max-width:640px){
+  button,[role="button"],.btn,.chip,.tab,.more{min-height:44px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo"><span class="dot"></span> شبكة إتقان</div>
+    <h1>كل المواقع</h1>
+    <p class="sub">فهرس واحد لكل مواقع الشبكة — ابحث بالاسم أو الوصف، أو تنقّل بالأقسام.</p>
+  </header>
+
+  <div class="searchbar">
+    <div class="search">
+      <input id="q" type="search" placeholder="ابحث عن موقع… (عربي أو إنجليزي)" autocomplete="off" aria-label="بحث">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+    </div>
+    <div class="count-line" id="countLine"></div>
+  </div>
+
+  <main id="sections"></main>
+  <div class="empty" id="empty">مفيش موقع مطابق لبحثك.</div>
+
+  <footer>شبكة إتقان — مواقع عربية للمحاسبة والمعايير والقراءة.</footer>
+</div>
+
+<script>
+const SITES = [
+  {n:"إتقان IFRS", e:"IFRS", u:"https://www.itqan-ifrs.com/", d:"المعايير الدولية للتقرير المالي بالعربي.", c:"acc", ic:"📘", col:"#0b3b5b"},
+  {n:"إتقان SOCPA", e:"SOCPA", u:"https://zomala.itqan-ifrs.com/", d:"دليلك لاختبار الزمالة السعودية.", c:"acc", ic:"🎓", col:"#1f6f5c"},
+  {n:"ميزان", e:"Mizan", u:"https://mizan.itqan-ifrs.com/", d:"اختبارات محاسبية قصيرة ومتدرجة.", c:"acc", ic:"⚖️", col:"#7a5230"},
+  {n:"سجلّي", e:"Sijli", u:"https://sijli.itqan-ifrs.com/", d:"يوميات المحاسب وملاحظاته.", c:"acc", ic:"🗒️", col:"#3f5c8a"},
+  {n:"دفاتر", e:"Dafatir", u:"https://dafatir.itqan-ifrs.com/", d:"تعلّم البرامج المحاسبية خطوة بخطوة.", c:"acc", ic:"🧾", col:"#5b4b8a"},
+  {n:"رفيق المحاسب", e:"Rafiq", u:"https://rafiq.itqan-ifrs.com/", d:"أدلة وحاسبات مالية وقوائم للمحاسب.", c:"acc", ic:"🧭", col:"#6b5b3a"},
+  {n:"شبكة إتقان", e:"Network", u:"https://network.itqan-ifrs.com/", d:"خريطة مواقع الشبكة والمعايير.", c:"acc", ic:"🕸️", col:"#2c6b7a"},
+  {n:"داشبورد المحاسب", e:"Dashboard", u:"https://dashboard.itqan-ifrs.com/", d:"لوحة متابعة سريعة للمحاسب.", c:"acc", ic:"📊", col:"#2f5d8a"},
+  {n:"سند", e:"Sanad", u:"https://sanad.itqan-ifrs.com/", d:"برنامج محاسبي عربي: فواتير ومخزون وتقارير.", c:"acc", ic:"🧮", col:"#0f7a6a"},
+  {n:"أدواتي", e:"Adawat", u:"https://adawat.itqan-ifrs.com/", d:"كل أدوات المحاسب في مكان واحد.", c:"acc", ic:"🧰", col:"#2c6b7a"},
+  {n:"جرد", e:"Jard", u:"https://jard.itqan-ifrs.com/", d:"جرد المخزون والبضائع.", c:"acc", ic:"📦", col:"#6b5a2a"},
+  {n:"محاسبة على القهوة", e:"Podcast", u:"https://podcast.itqan-ifrs.com/", d:"بودكاست محاسبة بالعربي.", c:"acc", ic:"🎙️", col:"#8a4a2a"},
+
+  {n:"زاد الذاكرين", e:"Athkar", u:"https://athkar.itqan-ifrs.com/", d:"أذكار وأدعية يومية.", c:"islam", ic:"🕌", col:"#1f6f5c"},
+  {n:"حكاية نبي", e:"Anbiya", u:"https://anbiya.itqan-ifrs.com/", d:"قصص الأنبياء للأطفال بأسلوب مبسّط.", c:"islam", ic:"📖", col:"#3d6b4f"},
+  {n:"نور الله", e:"Nour", u:"https://nour.itqan-ifrs.com/", d:"محتوى إسلامي مختصر.", c:"islam", ic:"🌙", col:"#4a5f8a"},
+
+  {n:"مملكة الحواديت", e:"Hawadit", u:"https://hawadit.itqan-ifrs.com/", d:"حكايات مصورة للأطفال.", c:"kids", ic:"🏰", col:"#a2553b"},
+  {n:"شبكة الحكايات", e:"Hikayat", u:"https://hikayat.itqan-ifrs.com/", d:"سبع مواقع عربية للقراءة والحكايات.", c:"kids", ic:"📚", col:"#8a5a2b"},
+  {n:"أبجديات", e:"Abjadiyat", u:"https://abjadiyat.itqan-ifrs.com/", d:"حروف وأرقام للأطفال.", c:"kids", ic:"🔤", col:"#c2792b"},
+  {n:"ألواني", e:"Talween", u:"https://talween.itqan-ifrs.com/", d:"لوّن والعب — ٥٥٨ رسمة.", c:"kids", ic:"🎨", col:"#b0487a"},
+
+  {n:"رواق", e:"Riwaq", u:"https://riwaq.itqan-ifrs.com/", d:"مكتبة عربية للنصوص الحرة — آلاف الكتب.", c:"books", ic:"📗", col:"#6b4f2a"},
+  {n:"اقتباس", e:"Eqtbas", u:"https://eqtbas.itqan-ifrs.com/", d:"حكم وأقوال المفكرين والأدباء.", c:"books", ic:"❝", col:"#4b5f7a"},
+  {n:"التاريخ يروي", e:"Tarikh", u:"https://tarikh.itqan-ifrs.com/", d:"قصص الماضي بروح الحاضر.", c:"books", ic:"🏺", col:"#7a5a3a"},
+
+
+  {n:"ليالي أم كلثوم", e:"Om Kalthoum", u:"https://omkalthoum.itqan-ifrs.com/", d:"أغانيها كاملة وحفلاتها وراديو ٢٤ ساعة.", c:"media", ic:"🎶", col:"#8a5a3b"},
+  {n:"نوفا تي في", e:"Nova TV", u:"https://nova.itqan-ifrs.com/", d:"قنوات تلفزيون مباشرة مجانية.", c:"media", ic:"📺", col:"#3b5a8a"},
+  {n:"جاوب لو تقدر", e:"Jawab", u:"https://jawab.itqan-ifrs.com/", d:"أسئلة في الدين والتاريخ والجغرافيا والمحاسبة.", c:"media", ic:"❓", col:"#3f5c8a"},
+  {n:"تحدي الحروف", e:"Kalima", u:"https://kalima.itqan-ifrs.com/", d:"دوّر على الكلمات المخفية.", c:"media", ic:"🔠", col:"#6b3f8a"},
+  {n:"كويز", e:"Quiz", u:"https://quiz.itqan-ifrs.com/", d:"اختبارات سريعة ومتنوعة.", c:"media", ic:"🎯", col:"#2f6b5a"},
+  {n:"هتستغرب", e:"Htstgrb", u:"https://htstgrb.itqan-ifrs.com/", d:"معلومات مفاجئة وألغاز.", c:"media", ic:"🤯", col:"#8a3f5c"},
+
+  {n:"وصلة", e:"Wasla", u:"https://wasla.itqan-ifrs.com/", d:"دليل متاجر حائل — كل الأسواق في وصلة.", c:"serv", ic:"🛍️", col:"#0f6b6b"},
+  {n:"مهنة", e:"Mihna", u:"https://mihna.itqan-ifrs.com/", d:"وظائف محاسبين في السعودية ومصر.", c:"serv", ic:"💼", col:"#3a5f8a"},
+  {n:"منجز", e:"Monjez", u:"https://monjez.itqan-ifrs.com/", d:"خدماتك ومعاملاتك في مكان واحد.", c:"serv", ic:"✅", col:"#2f6b4f"},
+  {n:"معمار", e:"Meamar", u:"https://meamar.itqan-ifrs.com/", d:"مواقع وتطبيقات للمحلات والمشاريع.", c:"serv", ic:"🏗️", col:"#6b5a3a"},
+  {n:"ترف", e:"TARAF", u:"https://taj.itqan-ifrs.com/", d:"تصاميم إطلالات وتفصيل على المقاس.", c:"serv", ic:"👗", col:"#8a2f5a"},
+  {n:"لافيرا", e:"LAVERA", u:"https://beauty.itqan-ifrs.com/", d:"صالون تجميل ومساج وحمامات.", c:"serv", ic:"💅", col:"#a2506b"},
+  {n:"نسيج", e:"NASEEJ", u:"https://almashaan.itqan-ifrs.com/", d:"أقمشة وتفصيل على المقاس.", c:"serv", ic:"🧵", col:"#5a5a2a"},
+  {n:"تطريز", e:"Tatreez", u:"https://tatreez.itqan-ifrs.com/", d:"أدوات التطريز والتصاميم.", c:"pers", ic:"🪡", col:"#7a4a6b"},
+  {n:"حسبة", e:"Hesba", u:"https://hesba.itqan-ifrs.com/", d:"حاسبة نهاية الخدمة والراتب والتأمينات.", c:"pers", ic:"🧮", col:"#0f6b7a"},
+  {n:"جيبي", e:"Jibi", u:"https://jibi.itqan-ifrs.com/", d:"متتبع المصروف اليومي.", c:"pers", ic:"💳", col:"#3f6b4f"},
+  {n:"منبه دواء", e:"Dawa", u:"https://dawa.itqan-ifrs.com/", d:"تذكير بمواعيد الدواء.", c:"pers", ic:"💊", col:"#8a4a4a"},
+  {n:"مشهد", e:"Mashhad", u:"https://mashhad.itqan-ifrs.com/", d:"دليل الأفلام والمسلسلات العالمية.", c:"media", ic:"🎬", col:"#8a6a1f"},
+  {n:"غرس", e:"Ghars", u:"https://ghars.itqan-ifrs.com/", d:"تربية الأطفال — دليل عملي بالأبحاث.", c:"kids", ic:"🌱", col:"#2f6b4f"},
+];
+
+const CATS = {
+  acc:   {t:"محاسبة ومعايير", ic:"📊"},
+  islam: {t:"إسلامي", ic:"🕌"},
+  books: {t:"كتب وأدب وتاريخ", ic:"📚"},
+  media: {t:"ترفيه وصوتيات", ic:"🎧"},
+  kids:  {t:"حواديت وأطفال", ic:"🧸"},
+  tools: {t:"أدوات وحاسبات", ic:"🧰"},
+  serv:  {t:"خدمات", ic:"🛠️"},
+  pers:  {t:"الأدوات الشخصية", ic:"🧰"}
+};
+
+/* ترتيب الأقسام الثابت — مش بيتغير مع كل تحميل */
+const CAT_ORDER = ["acc","islam","books","media","kids","tools","serv","pers"];
+
+const sectionsEl = document.getElementById("sections");
+const qEl = document.getElementById("q");
+const countLine = document.getElementById("countLine");
+const emptyEl = document.getElementById("empty");
+
+function norm(s){
+  return (s||"").toString().toLowerCase()
+    .replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه")
+    .replace(/[\u064B-\u0652]/g,"").trim();
+}
+
+function mono(s){ const t = (s||"").replace(/^ال/,"").trim(); return t.charAt(0) || "•"; }
+function cardHTML(s){
+  return `<a class="card" href="${s.u}" target="_blank" rel="noopener">
+    <span class="ic" style="background:${s.col}">${mono(s.n)}</span>
+    <span class="txt"><b>${s.n}</b><small>${s.d}</small><span class="ok"><i></i>شغال</span></span>
+  </a>`;
+}
+
+function render(filter){
+  const q = norm(filter);
+  sectionsEl.innerHTML = "";
+  let shown = 0;
+  for (const key of CAT_ORDER){
+    const list = SITES.filter(s => s.c === key && (!q || norm(s.n+" "+s.e+" "+s.d).includes(q)))
+      .slice().sort((a,b) => norm(a.n).localeCompare(norm(b.n), "ar"));
+    if (!list.length) continue;
+    shown += list.length;
+    const sec = document.createElement("section");
+    sec.className = "cat";
+    sec.innerHTML = `<h2>${CATS[key].t} <span class="n">${list.length}</span></h2>
+      <div class="grid">${list.map(cardHTML).join("")}</div>`;
+    sectionsEl.appendChild(sec);
+  }
+  emptyEl.style.display = shown ? "none" : "block";
+  const persCount = SITES.filter(s => s.c === 'pers').length;
+  const visitorCount = SITES.length - persCount;
+  const activeCats = CAT_ORDER.filter(k => k !== 'pers' && SITES.some(s => s.c === k)).length;
+  countLine.textContent = q
+    ? `${shown} نتيجة من ${SITES.length} عنصر`
+    : (persCount ? `${visitorCount} موقع في ${activeCats} أقسام · ${persCount} أدوات شخصية`
+                  : `${SITES.length} موقع في ${activeCats} أقسام`);
+}
+
+qEl.addEventListener("input", e => render(e.target.value));
+render("");
+</script>
+</body>
+</html>
