@@ -213,15 +213,14 @@ const SITES = [
   {n:"إتقان CMA", e:"CMA", u:"https://cma.itqan-ifrs.com/", d:"شهادة الإدارة المحاسبية CMA: شرح وأمثلة وأسئلة للجزئين.", c:"cert", ic:"📈", col:"#0e7c7b"},
   {n:"إتقان CIA", e:"CIA", u:"https://cia.itqan-ifrs.com/", d:"شهادة المراجع الداخلي المعتمد CIA: الأجزاء الثلاثة بشرح وأسئلة وPDF.", c:"cert", ic:"🛡️", col:"#155e75"},
   {n:"إتقان CPA", e:"CPA", u:"https://cpa.itqan-ifrs.com/", d:"شهادة المحاسب العام المعتمد CPA: الأقسام الستة بشرح وأسئلة ومحاكي وPDF.", c:"cert", ic:"🧮", col:"#0b5d4a"},
-  {n:"ميزان", e:"Mizan", u:"https://mizan.itqan-ifrs.com/", d:"اختبارات محاسبية قصيرة ومتدرجة.", c:"acc", ic:"⚖️", col:"#7a5230"},
-  {n:"سجلّي", e:"Sijli", u:"https://sijli.itqan-ifrs.com/", d:"يوميات المحاسب وملاحظاته.", c:"acc", ic:"🗒️", col:"#3f5c8a"},
-  {n:"دفاتر", e:"Dafatir", u:"https://dafatir.itqan-ifrs.com/", d:"تعلّم البرامج المحاسبية خطوة بخطوة.", c:"acc", ic:"🧾", col:"#5b4b8a"},
-  {n:"رفيق المحاسب", e:"Rafiq", u:"https://rafiq.itqan-ifrs.com/", d:"أدلة وحاسبات مالية وقوائم للمحاسب.", c:"acc", ic:"🧭", col:"#6b5b3a"},
-  {n:"شبكة إتقان", e:"Network", u:"https://network.itqan-ifrs.com/", d:"خريطة مواقع الشبكة والمعايير.", c:"acc", ic:"🕸️", col:"#2c6b7a"},
-  {n:"داشبورد المحاسب", e:"Dashboard", u:"https://dashboard.itqan-ifrs.com/", d:"لوحة متابعة سريعة للمحاسب.", c:"acc", ic:"📊", col:"#2f5d8a"},
-  {n:"سند", e:"Sanad", u:"https://sanad.itqan-ifrs.com/", d:"برنامج محاسبي عربي: فواتير ومخزون وتقارير.", c:"acc", ic:"🧮", col:"#0f7a6a"},
-  {n:"أدواتي", e:"Adawat", u:"https://adawat.itqan-ifrs.com/", d:"كل أدوات المحاسب في مكان واحد.", c:"acc", ic:"🧰", col:"#2c6b7a"},
-  {n:"جرد", e:"Jard", u:"https://jard.itqan-ifrs.com/", d:"جرد المخزون والبضائع.", c:"acc", ic:"📦", col:"#6b5a2a"},
+  {n:"ميزان", e:"Mizan", u:"https://mizan.itqan-ifrs.com/", d:"اختبارات محاسبية قصيرة ومتدرجة.", c:"day", ic:"⚖️", col:"#7a5230"},
+  {n:"سجلّي", e:"Sijli", u:"https://sijli.itqan-ifrs.com/", d:"يوميات المحاسب وملاحظاته.", c:"day", ic:"🗒️", col:"#3f5c8a"},
+  {n:"دفاتر", e:"Dafatir", u:"https://dafatir.itqan-ifrs.com/", d:"تعلّم البرامج المحاسبية خطوة بخطوة.", c:"day", ic:"🧾", col:"#5b4b8a"},
+  {n:"رفيق المحاسب", e:"Rafiq", u:"https://rafiq.itqan-ifrs.com/", d:"أدلة وحاسبات مالية وقوائم للمحاسب.", c:"day", ic:"🧭", col:"#6b5b3a"},
+  {n:"داشبورد المحاسب", e:"Dashboard", u:"https://dashboard.itqan-ifrs.com/", d:"لوحة متابعة سريعة للمحاسب.", c:"day", ic:"📊", col:"#2f5d8a"},
+  {n:"سند", e:"Sanad", u:"https://sanad.itqan-ifrs.com/", d:"برنامج محاسبي عربي: فواتير ومخزون وتقارير.", c:"day", ic:"🧮", col:"#0f7a6a"},
+  {n:"أدواتي", e:"Adawat", u:"https://adawat.itqan-ifrs.com/", d:"كل أدوات المحاسب في مكان واحد.", c:"day", ic:"🧰", col:"#2c6b7a"},
+  {n:"جرد", e:"Jard", u:"https://jard.itqan-ifrs.com/", d:"جرد المخزون والبضائع.", c:"day", ic:"📦", col:"#6b5a2a"},
   {n:"محاسبة على القهوة", e:"Podcast", u:"https://podcast.itqan-ifrs.com/", d:"بودكاست محاسبة بالعربي.", c:"cert", ic:"🎙️", col:"#8a4a2a"},
 
   {n:"زاد الذاكرين", e:"Athkar", u:"https://athkar.itqan-ifrs.com/", d:"أذكار وأدعية يومية.", c:"islam", ic:"🕌", col:"#1f6f5c"},
@@ -268,11 +267,12 @@ const CATS = {
   kids:  {t:"حواديت وأطفال", ic:"🧸"},
   tools: {t:"أدوات وحاسبات", ic:"🧰"},
   serv:  {t:"خدمات", ic:"🛠️"},
-  pers:  {t:"الأدوات الشخصية", ic:"🧰"}
+  pers:  {t:"الأدوات الشخصية", ic:"🧰"},
+  day:   {t:"يومية المحاسب", ic:"📅"}
 };
 
 /* ترتيب الأقسام الثابت — مش بيتغير مع كل تحميل */
-const CAT_ORDER = ["cert","acc","islam","books","media","kids","tools","serv","pers"];
+const CAT_ORDER = ["cert","acc","islam","books","media","kids","tools","serv","pers","day"];
 
 const sectionsEl = document.getElementById("sections");
 const qEl = document.getElementById("q");
