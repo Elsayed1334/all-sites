@@ -272,6 +272,10 @@ const CATS = {
 
 /* ترتيب الأقسام الثابت — مش بيتغير مع كل تحميل */
 const CAT_ORDER = ["cert","day","islam","books","media","kids","tools","serv","pers"];
+/* ترتيب ثابت لكروت قسم الشهادات المهنية: IFRS ثم SOCPA ثم CIA ثم CMA ثم CPA ثم البودكاست، وكويز آخر واحد */
+const CAT_SORT = {
+  cert: ["إتقان IFRS","إتقان SOCPA","إتقان CIA","إتقان CMA","إتقان CPA","محاسبة على القهوة","إتقان كويز"]
+};
 
 const sectionsEl = document.getElementById("sections");
 const qEl = document.getElementById("q");
@@ -297,8 +301,11 @@ function render(filter){
   sectionsEl.innerHTML = "";
   let shown = 0;
   for (const key of CAT_ORDER){
+    const ord = CAT_SORT[key];
+    const rank = n => { const i = ord ? ord.indexOf(n) : -1; return i < 0 ? 99 : i; };
     const list = SITES.filter(s => s.c === key && (!q || norm(s.n+" "+s.e+" "+s.d).includes(q)))
-      .slice().sort((a,b) => norm(a.n).localeCompare(norm(b.n), "ar"));
+      .slice().sort((a,b) => ord ? (rank(a.n) - rank(b.n) || norm(a.n).localeCompare(norm(b.n), "ar"))
+                                 : norm(a.n).localeCompare(norm(b.n), "ar"));
     if (!list.length) continue;
     shown += list.length;
     const sec = document.createElement("section");
