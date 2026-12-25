@@ -220,6 +220,7 @@ const SITES = [
   {n:"داشبورد المحاسب", e:"Dashboard", u:"https://dashboard.itqan-ifrs.com/", d:"لوحة متابعة سريعة للمحاسب.", c:"day", ic:"📊", col:"#2f5d8a"},
   {n:"سند", e:"Sanad", u:"https://sanad.itqan-ifrs.com/", d:"برنامج محاسبي عربي: فواتير ومخزون وتقارير.", c:"day", ic:"🧮", col:"#0f7a6a"},
   {n:"أدواتي", e:"Adawat", u:"https://adawat.itqan-ifrs.com/", d:"كل أدوات المحاسب في مكان واحد.", c:"day", ic:"🧰", col:"#2c6b7a"},
+  {n:"مهنة", e:"Mihna", u:"https://mihna.itqan-ifrs.com/", d:"وظائف محاسبين في السعودية ومصر.", c:"day", ic:"💼", col:"#3a5f8a"},
   {n:"جرد", e:"Jard", u:"https://jard.itqan-ifrs.com/", d:"جرد المخزون والبضائع.", c:"day", ic:"📦", col:"#6b5a2a"},
   {n:"محاسبة على القهوة", e:"Podcast", u:"https://podcast.itqan-ifrs.com/", d:"بودكاست محاسبة بالعربي.", c:"cert", ic:"🎙️", col:"#8a4a2a"},
 
@@ -245,7 +246,6 @@ const SITES = [
   {n:"هتستغرب", e:"Htstgrb", u:"https://htstgrb.itqan-ifrs.com/", d:"معلومات مفاجئة وألغاز.", c:"media", ic:"🤯", col:"#8a3f5c"},
 
   {n:"وصلة", e:"Wasla", u:"https://wasla.itqan-ifrs.com/", d:"دليل متاجر حائل — كل الأسواق في وصلة.", c:"serv", ic:"🛍️", col:"#0f6b6b"},
-  {n:"مهنة", e:"Mihna", u:"https://mihna.itqan-ifrs.com/", d:"وظائف محاسبين في السعودية ومصر.", c:"serv", ic:"💼", col:"#3a5f8a"},
   {n:"منجز", e:"Monjez", u:"https://monjez.itqan-ifrs.com/", d:"خدماتك ومعاملاتك في مكان واحد.", c:"serv", ic:"✅", col:"#2f6b4f"},
   {n:"معمار", e:"Meamar", u:"https://meamar.itqan-ifrs.com/", d:"مواقع وتطبيقات للمحلات والمشاريع.", c:"serv", ic:"🏗️", col:"#6b5a3a"},
   {n:"ترف", e:"TARAF", u:"https://taj.itqan-ifrs.com/", d:"تصاميم إطلالات وتفصيل على المقاس.", c:"serv", ic:"👗", col:"#8a2f5a"},
@@ -260,7 +260,6 @@ const SITES = [
 
 const CATS = {
   cert:  {t:"الشهادات المهنية", ic:"🎓"},
-  acc:   {t:"محاسبة ومعايير", ic:"📊"},
   islam: {t:"إسلامي", ic:"🕌"},
   books: {t:"كتب وأدب وتاريخ", ic:"📚"},
   media: {t:"ترفيه وصوتيات", ic:"🎧"},
@@ -272,7 +271,7 @@ const CATS = {
 };
 
 /* ترتيب الأقسام الثابت — مش بيتغير مع كل تحميل */
-const CAT_ORDER = ["cert","acc","islam","books","media","kids","tools","serv","pers","day"];
+const CAT_ORDER = ["cert","day","islam","books","media","kids","tools","serv","pers"];
 
 const sectionsEl = document.getElementById("sections");
 const qEl = document.getElementById("q");
