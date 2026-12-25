@@ -274,7 +274,9 @@ const CATS = {
 const CAT_ORDER = ["cert","day","islam","books","media","kids","tools","serv","pers"];
 /* ترتيب ثابت لكروت قسم الشهادات المهنية: IFRS ثم SOCPA ثم CIA ثم CMA ثم CPA ثم البودكاست، وكويز آخر واحد */
 const CAT_SORT = {
-  cert: ["إتقان IFRS","إتقان SOCPA","إتقان CIA","إتقان CMA","إتقان CPA","محاسبة على القهوة","إتقان كويز"]
+  cert: ["إتقان IFRS","إتقان SOCPA","إتقان CIA","إتقان CMA","إتقان CPA","محاسبة على القهوة","إتقان كويز"],
+  /* قسم المحاسبة: رفيق المحاسب ثم مهنة في المقدمة، وبعدهم باقي المواقع زي ما هي */
+  day: ["رفيق المحاسب","مهنة"]
 };
 
 const sectionsEl = document.getElementById("sections");
