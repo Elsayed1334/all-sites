@@ -225,7 +225,7 @@ const SITES = [
   {n:"محاسبة على القهوة", e:"Podcast", u:"https://podcast.itqan-ifrs.com/", d:"بودكاست محاسبة بالعربي.", c:"cert", ic:"🎙️", col:"#8a4a2a"},
 
   {n:"زاد الذاكرين", e:"Athkar", u:"https://athkar.itqan-ifrs.com/", d:"أذكار وأدعية يومية.", c:"islam", ic:"🕌", col:"#1f6f5c"},
-  {n:"حكاية نبي", e:"Anbiya", u:"https://anbiya.itqan-ifrs.com/", d:"قصص الأنبياء للأطفال بأسلوب مبسّط.", c:"islam", ic:"📖", col:"#3d6b4f"},
+  {n:"حكاية نبي", e:"Anbiya", u:"https://anbiya.itqan-ifrs.com/", d:"قصص الأنبياء للأطفال بأسلوب مبسّط.", c:"islam", ic:"📖", img:"https://anbiya.itqan-ifrs.com/logo-96.png", col:"#3d6b4f"},
   {n:"نور الله", e:"Nour", u:"https://nour.itqan-ifrs.com/", d:"محتوى إسلامي مختصر.", c:"islam", ic:"🌙", col:"#4a5f8a"},
 
   {n:"مملكة الحواديت", e:"Hawadit", u:"https://hawadit.itqan-ifrs.com/", d:"حكايات مصورة للأطفال.", c:"kids", ic:"🏰", col:"#a2553b"},
@@ -291,7 +291,7 @@ function norm(s){
 function mono(s){ const t = (s||"").replace(/^إتقان\s+/,"").replace(/^ال/,"").trim(); return t.charAt(0) || "•"; }
 function cardHTML(s){
   return `<a class="card" href="${s.u}" target="_blank" rel="noopener">
-    <span class="ic" style="background:${s.col}">${mono(s.n)}</span>
+    <span class="ic" style="background:${s.col}">${s.img?`<img src="${s.img}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block">`:mono(s.n)}</span>
     <span class="txt"><b>${s.n}</b><small>${s.d}</small><span class="ok"><i></i>شغال</span></span>
   </a>`;
 }
