@@ -285,7 +285,7 @@ function norm(s){
     .replace(/[\u064B-\u0652]/g,"").trim();
 }
 
-function mono(s){ const t = (s||"").replace(/^ال/,"").trim(); return t.charAt(0) || "•"; }
+function mono(s){ const t = (s||"").replace(/^إتقان\s+/,"").replace(/^ال/,"").trim(); return t.charAt(0) || "•"; }
 function cardHTML(s){
   return `<a class="card" href="${s.u}" target="_blank" rel="noopener">
     <span class="ic" style="background:${s.col}">${mono(s.n)}</span>
