@@ -208,11 +208,11 @@ img,video,iframe{max-width:100%}
 
 <script>
 const SITES = [
-  {n:"إتقان IFRS", e:"IFRS", u:"https://www.itqan-ifrs.com/", d:"المعايير الدولية للتقرير المالي بالعربي.", c:"acc", ic:"📘", col:"#0b3b5b"},
-  {n:"إتقان SOCPA", e:"SOCPA", u:"https://zomala.itqan-ifrs.com/", d:"دليلك لاختبار الزمالة السعودية.", c:"acc", ic:"🎓", col:"#1f6f5c"},
-  {n:"إتقان CMA", e:"CMA", u:"https://cma.itqan-ifrs.com/", d:"شهادة الإدارة المحاسبية CMA: شرح وأمثلة وأسئلة للجزئين.", c:"acc", ic:"📈", col:"#0e7c7b"},
-  {n:"إتقان CIA", e:"CIA", u:"https://cia.itqan-ifrs.com/", d:"شهادة المراجع الداخلي المعتمد CIA: الأجزاء الثلاثة بشرح وأسئلة وPDF.", c:"acc", ic:"🛡️", col:"#155e75"},
-  {n:"إتقان CPA", e:"CPA", u:"https://cpa.itqan-ifrs.com/", d:"شهادة المحاسب العام المعتمد CPA: الأقسام الستة بشرح وأسئلة ومحاكي وPDF.", c:"acc", ic:"🧮", col:"#0b5d4a"},
+  {n:"إتقان IFRS", e:"IFRS", u:"https://www.itqan-ifrs.com/", d:"المعايير الدولية للتقرير المالي بالعربي.", c:"cert", ic:"📘", col:"#0b3b5b"},
+  {n:"إتقان SOCPA", e:"SOCPA", u:"https://zomala.itqan-ifrs.com/", d:"دليلك لاختبار الزمالة السعودية.", c:"cert", ic:"🎓", col:"#1f6f5c"},
+  {n:"إتقان CMA", e:"CMA", u:"https://cma.itqan-ifrs.com/", d:"شهادة الإدارة المحاسبية CMA: شرح وأمثلة وأسئلة للجزئين.", c:"cert", ic:"📈", col:"#0e7c7b"},
+  {n:"إتقان CIA", e:"CIA", u:"https://cia.itqan-ifrs.com/", d:"شهادة المراجع الداخلي المعتمد CIA: الأجزاء الثلاثة بشرح وأسئلة وPDF.", c:"cert", ic:"🛡️", col:"#155e75"},
+  {n:"إتقان CPA", e:"CPA", u:"https://cpa.itqan-ifrs.com/", d:"شهادة المحاسب العام المعتمد CPA: الأقسام الستة بشرح وأسئلة ومحاكي وPDF.", c:"cert", ic:"🧮", col:"#0b5d4a"},
   {n:"ميزان", e:"Mizan", u:"https://mizan.itqan-ifrs.com/", d:"اختبارات محاسبية قصيرة ومتدرجة.", c:"acc", ic:"⚖️", col:"#7a5230"},
   {n:"سجلّي", e:"Sijli", u:"https://sijli.itqan-ifrs.com/", d:"يوميات المحاسب وملاحظاته.", c:"acc", ic:"🗒️", col:"#3f5c8a"},
   {n:"دفاتر", e:"Dafatir", u:"https://dafatir.itqan-ifrs.com/", d:"تعلّم البرامج المحاسبية خطوة بخطوة.", c:"acc", ic:"🧾", col:"#5b4b8a"},
@@ -242,7 +242,7 @@ const SITES = [
   {n:"نوفا تي في", e:"Nova TV", u:"https://nova.itqan-ifrs.com/", d:"قنوات تلفزيون مباشرة مجانية.", c:"media", ic:"📺", col:"#3b5a8a"},
   {n:"جاوب لو تقدر", e:"Jawab", u:"https://jawab.itqan-ifrs.com/", d:"أسئلة في الدين والتاريخ والجغرافيا والمحاسبة.", c:"media", ic:"❓", col:"#3f5c8a"},
   {n:"تحدي الحروف", e:"Kalima", u:"https://kalima.itqan-ifrs.com/", d:"دوّر على الكلمات المخفية.", c:"media", ic:"🔠", col:"#6b3f8a"},
-  {n:"كويز", e:"Quiz", u:"https://quiz.itqan-ifrs.com/", d:"اختبارات سريعة ومتنوعة.", c:"media", ic:"🎯", col:"#2f6b5a"},
+  {n:"إتقان كويز", e:"Quiz", u:"https://quiz.itqan-ifrs.com/", d:"اختبارات سريعة ومتنوعة.", c:"cert", ic:"🎯", col:"#2f6b5a"},
   {n:"هتستغرب", e:"Htstgrb", u:"https://htstgrb.itqan-ifrs.com/", d:"معلومات مفاجئة وألغاز.", c:"media", ic:"🤯", col:"#8a3f5c"},
 
   {n:"وصلة", e:"Wasla", u:"https://wasla.itqan-ifrs.com/", d:"دليل متاجر حائل — كل الأسواق في وصلة.", c:"serv", ic:"🛍️", col:"#0f6b6b"},
@@ -260,6 +260,7 @@ const SITES = [
 ];
 
 const CATS = {
+  cert:  {t:"الشهادات المهنية", ic:"🎓"},
   acc:   {t:"محاسبة ومعايير", ic:"📊"},
   islam: {t:"إسلامي", ic:"🕌"},
   books: {t:"كتب وأدب وتاريخ", ic:"📚"},
@@ -271,7 +272,7 @@ const CATS = {
 };
 
 /* ترتيب الأقسام الثابت — مش بيتغير مع كل تحميل */
-const CAT_ORDER = ["acc","islam","books","media","kids","tools","serv","pers"];
+const CAT_ORDER = ["cert","acc","islam","books","media","kids","tools","serv","pers"];
 
 const sectionsEl = document.getElementById("sections");
 const qEl = document.getElementById("q");
